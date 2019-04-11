@@ -25,20 +25,20 @@ Step 2.)  Turn on phone and have “MIT AI2 companion” downloaded on it
 Same as Materials
 
 **Test Procedures** 
+Step 1.) Launch the MIT code building website
 
-Step 1.)Build each circuit according to the schematics in our printed lab manual
+Step 2.) Decide on what apps function should be
 
-Step 2.) Measure the voltage at each location as displayed in the lab manual, record data.
+Step 3.) Begin building code functions to execute desired output
 
-Step 3.) Repeat for if the switch was off. For parts 4 and 6, take 4 midpoints data as well. 
+Step 4.) Link Android phone to website to serve as an interface for testing
 
-Step 4.) Use recorded voltage data to determine the voltage across various components
-
-Step 5.) Using V=IR, calculate the voltage through the specified components in the lab manual
+Step 6.) Verify code functions as hope
 
 **Test Results**
 
-Arduino codes approved by Robby in person. The LED blinked appropriately, as well as dimming and brightening. Our fan performed accurately in terms of winding up to a set speed then winding down over the course of a predetermined time frame within Arduino.
+MIT code online was approved during lab. App was tested by various people and verified that it functions properly and fulfills its purpose. 
+
 
 <img width="769" alt="Screen Shot 2019-04-03 at 3 42 22 PM" src="https://user-images.githubusercontent.com/46762563/55922873-20e9da80-5bd1-11e9-8e5c-2417ab949ea0.png">
 
@@ -58,6 +58,6 @@ Students and employees of UK will use this to see how well they know the Univers
 
 
 **Discussion**
-
+During this lab, our group got the chance to experiment with coding more in depth and see more how it can be used in real life applications, like building apps. We had a couple issues setting up some code portions;  the color of the background wouldn't change upon a click, the color of the text wouldn't match the rest, or the app wouldn't reset when told to. However, we managed to troubleshoot and eventually get these figured out to create fully functioning app. Throughout the lab, our group had fun refreshing our programming skills and brainstorming to determine the most efficient way to code our app to perform the tasks we selected. The most difficult part of this lab was remembering our previous coding skills from freshman year and being able to apply them to carry out these various tasks. Throughout this lab, it was very rewarding to see that what we typed into a website on a laptop could be carried over into a fully functioning app on a phone. 
 
 
