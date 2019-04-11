@@ -40,12 +40,9 @@ Step 5.) Using V=IR, calculate the voltage through the specified components in t
 
 Arduino codes approved by Robby in person. The LED blinked appropriately, as well as dimming and brightening. Our fan performed accurately in terms of winding up to a set speed then winding down over the course of a predetermined time frame within Arduino.
 
+<img width="769" alt="Screen Shot 2019-04-03 at 3 42 22 PM" src="https://user-images.githubusercontent.com/46762563/55922873-20e9da80-5bd1-11e9-8e5c-2417ab949ea0.png">
 
 
-
-
-
-Circuit 3.
 
 **Lab Questions**
 
