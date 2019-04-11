@@ -51,6 +51,7 @@ Our app is a knowledge based survey that tests how well people know the Universi
 
 How will it be used?
 This survey will be used to see if a better history and general knowledge of Kentucky is needed in classes and around campus. We will collect the results of the survey and see if what needs to be done based on our results.
+
 Who will use it?
 Students and employees of UK will use this to see how well they know the University they work at or attend.
 
