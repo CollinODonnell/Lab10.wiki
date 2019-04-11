@@ -2,7 +2,7 @@ Lab 10- Android Programming
 
 By: Katelyn Rice and Collin O'Donnell
 
-**Summary:** The purpose of this lab is to learn a simple method of creating program or “apps” for Android devices. This lab was really to show us what it's like to create an app and the work involved in the coding of it. We’ve practicing some coding with our robots, but this was a blank canvas to make anything we wanted. A lot of trial and error to see what works and what does not. 
+**Summary:** The purpose of this lab is to learn a simple method of creating program or “apps” for Android devices. This lab was really to show us what it's like to create an app and the work involved in the coding of it. We’ve practicing some coding with our robots, but this was a blank canvas to make anything we wanted. A lot of trial and error to see what works and what does not. Look under the code section to see our .aia file.
 
 **Materials** 
 
@@ -61,6 +61,6 @@ Students and employees of UK will use this to see how well they know the Univers
 
 
 **Discussion**
-During this lab, our group got the chance to experiment with our arduino and transistors more in depth and see more accurately how it can be used in real life applications. We had a couple issues setting up some circuits; no connection to ground on accident, an LED in the wrong way, pins connected to the wrong pins of the potentiometer, etc. However, we managed to troubleshoot and eventually get these figured out to create fully functioning circuits. Throughout the lab, our group had fun refreshing our programming skills and brainstorming to determine the most efficient way to code our circuit to perform the tasks we were assigned. The most difficult part of this lab was remembering our previous coding skills from freshman year and being able to apply them to carry out these various tasks. Subpar materials made this lab more difficult, our fan was iffy on how much power it needed to start. During some trials, the fan would work great and carry out the code adequately, however, during some trials, the fan wouldn’t start on its own, or it would get stuck, or the batteries would start to die. These small malfunctions made the lab very frustrating when trying to successfully code the fan to start, wind up, and stop. In the end, however, we did manage to have a few good runs. 
+
 
 
